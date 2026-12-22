@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-12-21 22:25:45",
+  "total_evaluated": 60,
+  "evaluation_duration_seconds": 7.94,
+  "model": "claude-3-7-sonnet-20250219",
+  "mock_mode": false,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1": 1.0,
+  "accuracy": 1.0,
+  "energy_type_accuracy": 0.875,
+  "confusion_matrix": {
+    "true_negatives": 36,
+    "false_positives": 0,
+    "false_negatives": 0,
+    "true_positives": 24
+  },
+  "misclassified_count": 0,
+  "misclassified_reports": []
+}
