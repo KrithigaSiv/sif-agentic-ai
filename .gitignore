@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+
+# Environment Variables & Secrets
+.env
+.env.local
+*.env
+
+# SQLite Databases & Checkpoint Storage
+*.db
+*.sqlite3
+data/graph_checkpoints.db
+test_*.db
+
+# Cache & Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.cache/
+
+# ChromaDB Data Storage
+data/chroma_db/
+
+# IDE & Operating System
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
