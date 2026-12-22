@@ -1,0 +1,34 @@
+# COMPANY STANDARD OPERATING PROCEDURE
+# Document ID: SOP-HSE-005 | Revision: 3.0
+# Title: Trenching, Shoring, and Excavation Safety Procedure
+# Organization: Apex Industrial & Construction Services
+
+SECTION 1.0 SCOPE AND POLICY
+Applies to all open cuts, trenches, shafts, and excavations dug by or for Apex Industrial. Trench cave-ins are catastrophic events involving thousands of pounds of soil collapsing in seconds with high fatality rates. No worker shall enter an excavation 5 feet or greater in depth without an engineered protective system.
+
+SECTION 2.0 COMPETENT PERSON RESPONSIBILITIES
+2.1 A trained Excavation Competent Person must be on site during all excavation operations.
+2.2 The Competent Person must inspect trenches daily prior to work, after heavy rain, freezing/thawing, blasting, or any event increasing soil instability.
+2.3 The Competent Person has complete stop-work authority to remove workers immediately upon detecting signs of fissuring, tension cracks, slumping, or undercutting.
+
+SECTION 3.0 SOIL CLASSIFICATION AND PROTECTIVE SYSTEMS
+3.1 Soil must be tested and classified using visual and manual methods (thumb penetration, plasticity, dry strength test). Unless proven otherwise, soil on Apex sites is treated as Type C (most unstable).
+3.2 Sloping and Benching: Type C soil must be sloped at a ratio of 1.5 horizontal to 1.0 vertical (34 degrees from horizontal).
+3.3 Trench Shields (Trench Boxes):
+    a) Trench boxes must bear the manufacturer approval plate indicating soil depth rating.
+    b) Shields must extend at least 18 inches above the top of the trench if the excavation is sloped above the box.
+    c) Backfilling between the shield and trench wall is required to prevent shield lateral movement during soil shifting.
+    d) Workers must never remain inside the shield while the shield is being hoisted or pulled forward.
+
+SECTION 4.0 UNDERGROUND UTILITY CLEARANCES (CALL BEFORE YOU DIG)
+4.1 The local One-Call (811) notification service must be called at least 48 hours prior to mechanical excavation.
+4.2 High-risk utility corridors (high-pressure gas pipelines, fiber optic lines, energized electrical cables) must be exposed by hand-digging or vacuum hydro-excavation within 3 feet of the marked line. Mechanical excavators must maintain a 3-foot clearance zone until utilities are physically exposed.
+
+SECTION 5.0 ACCESS AND EGRESS REQUIREMENTS
+5.1 In excavations 4 feet or deeper, certified heavy-duty ladders or stairways must be spaced so that workers travel no more than 25 feet laterally to reach an exit point.
+5.2 Extension ladders must extend at least 3 feet above the top of the trench and be securely tied off to prevent slippage.
+
+SECTION 6.0 SPOIL PILES AND SURFACE LOADS
+6.1 Excavated soil spoil piles, rocks, and tools must be deposited at least 3 feet (1 meter) back from the edge of the trench (exceeding OSHA minimum of 2 feet for enhanced company safety factor).
+6.2 Heavy construction traffic (dump trucks, excavators, loaders) must be kept back at least 10 feet from trench edges, or stop-logs/berms installed to prevent surcharge loading and equipment rollovers.
+

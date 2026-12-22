@@ -1,0 +1,21 @@
+# OSHA Standard 29 CFR 1910 Subpart O - Machinery and Machine Guarding
+NOTE: This document contains concise paraphrased technical summaries for precursor detection and automated safety retrieval. Verify official regulatory requirements at osha.gov.
+
+[SECTION: 1910.212(a)(1)] General Requirements for Machine Guarding
+One or more methods of machine guarding must be provided to protect the operator and other employees in the machine area from hazards such as those created by point of operation, ingoing nip points, rotating parts, flying chips, and sparks. Examples: barrier guards, two-hand tripping devices, and electronic presence-sensing safety devices.
+
+[SECTION: 1910.212(a)(3)] Point of Operation Guarding
+The point of operation of machines whose operation exposes an employee to injury must be guarded. The guarding device must conform to applicable standards or be designed to prevent the operator from having any part of their body in the danger zone during the operating cycle. Hand feeding tools must not substitute for physical barriers.
+
+[SECTION: 1910.212(a)(5)] Exposure of Blades
+Blades of fans must be guarded whenever periphery of blades is less than seven (7) feet above the floor or working level. Guard mesh openings must not exceed one-half inch.
+
+[SECTION: 1910.212(b)] Anchoring Fixed Machinery
+Machines designed for a fixed location must be securely anchored to prevent walking or moving during operation (e.g., drill presses, pedestal grinders, milling machines, and mechanical punch presses).
+
+[SECTION: 1910.215] Abrasive Wheel Machinery (Bench Grinders)
+Abrasive wheels must be fitted with protective safety hoods covering the spindle and at least 75% of the wheel periphery. Work rests must be kept rigidly adjusted with a maximum opening of 1/8 inch (3.2 mm) from the wheel to prevent workpieces from jamming. Adjustable tongue guards must be positioned within 1/4 inch (6.4 mm) of the wheel periphery.
+
+[SECTION: 1910.219] Mechanical Power-Transmission Apparatus
+Flywheels, shafting, pulleys, belts, connecting rods, sprockets, and chains operating at 7 feet or less from the floor or working platform must be completely enclosed by substantial metal guards. Open rotating shaft ends projecting beyond bearing housings must be enclosed by smooth stationary casing.
+

@@ -1,0 +1,27 @@
+# OSHA Standard 29 CFR 1926 Subpart CC - Cranes and Derricks in Construction
+NOTE: This document contains concise paraphrased technical summaries for precursor detection and automated safety retrieval. Verify official regulatory requirements at osha.gov.
+
+[SECTION: 1926.1400] Scope and Machinery Types
+Covers all power-operated hoisting equipment used in construction that can hoist, lower, and horizontally move suspended loads. Includes mobile cranes, crawler cranes, tower cranes, rough terrain cranes, boom trucks, and sideboom tractors. Primary high-energy hazards: gravity (dropped loads), motion (struck-by/crush), and electrical (overhead line contact).
+
+[SECTION: 1926.1402] Ground Conditions and Outrigger Support
+Equipment must not be assembled or used unless ground conditions (firmness, draining, absence of sub-surface voids) are firm, drained, and graded to support crane and load. Outriggers must be fully extended and locked according to manufacturer load charts. Cribbing or outrigger pads must be structurally sound and adequately sized to distribute bearing pressure.
+
+[SECTION: 1926.1407 - 1926.1411] Power Line Safety and Clearance Distances
+Before operating near power lines, the employer must identify maximum crane working radius and determine if any part of the equipment, load line, or load could get closer than 20 feet (up to 350 kV) or 50 feet (over 350 kV). Dedicated spotters with direct communication to the crane operator must be posted if working inside the encroachment zone.
+
+[SECTION: 1926.1417] Operation and Load Chart Limits
+The crane operator must not hoist any load that exceeds rated capacity specified in the manufacturer load rating chart. Hoist limit switches, boom angle indicators, and anti-two-block (A2B) devices must be tested and fully operational prior to lifting. Overriding or bypassing safety limit switches during lifting is prohibited.
+
+[SECTION: 1926.1419 - 1926.1422] Signals and Communication
+A qualified signal person must be provided when the point of operation is not in direct view of the operator, or when the operator's view of direction of travel is obstructed. Only standard hand signals or dedicated two-way radio channels are permitted. An emergency stop signal may be given by anyone and must be obeyed immediately by the crane operator.
+
+[SECTION: 1926.1424] Work Area Control and Swing Radius Barricading
+Employers must barricade or demarcate accessible areas within the crane's swing radius (rear rotating superstructure counterweight) to prevent employees from entering and being struck or crushed against the crane carrier or adjacent structures. Warning signs must alert employees not to enter the hazard zone.
+
+[SECTION: 1926.1425] Keeping Clear of Suspended Loads
+Hoisting routes must be planned to minimize employee exposure to suspended loads. No employee is permitted to stand or walk directly beneath a suspended load or within the fall zone. Tag lines must be used to guide loads without placing hands or body directly against swinging material.
+
+[SECTION: 1926.1432] Critical Lift Planning
+A written lift plan and peer review are required for critical lifts (defined as lifts exceeding 75% of rated load chart capacity, tandem/dual crane lifts, lifts over occupied structures, or personnel hoisting).
+

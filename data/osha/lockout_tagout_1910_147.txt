@@ -1,0 +1,27 @@
+# OSHA Standard 29 CFR 1910.147 - The Control of Hazardous Energy (Lockout/Tagout)
+NOTE: This document contains concise paraphrased technical summaries for precursor detection and automated safety retrieval. Verify official regulatory requirements at osha.gov.
+
+[SECTION: 1910.147(a)] Scope and Energy Scope
+Covers servicing and maintenance of machines and equipment where unexpected energization, start-up, or release of stored energy could cause serious injury or fatality. Energy sources include electrical, mechanical, hydraulic, pneumatic, chemical, thermal, and stored mechanical energy (gravity counterweights, compressed springs).
+
+[SECTION: 1910.147(c)(1)] Energy Control Program
+Employers must establish an energy control program consisting of documented energy control procedures, employee training, and periodic inspections. The objective is to ensure equipment is isolated from energy sources and rendered inoperative prior to service or maintenance.
+
+[SECTION: 1910.147(c)(4)] Machine-Specific Energy Control Procedures
+Documented specific steps must exist for shutting down, isolating, blocking, and securing machines. Specific procedures must outline placement, removal, and transfer of lockout/tagout devices and specific requirements for testing machines to verify energy isolation effectiveness.
+
+[SECTION: 1910.147(c)(5)] Lockout Devices and Hardware Criteria
+Lockout devices (padlocks, hasps, cable lockouts) must be provided by the employer, standardized by color, shape, or size, and durable enough to withstand environmental conditions. Padlocks must be singularly identified, used exclusively for energy control, and keyed differently so that each authorized employee has exclusive key control.
+
+[SECTION: 1910.147(d)(4)] Device Application and Isolation
+Lockout devices must be affixed to each energy-isolating device by authorized employees. Energy-isolating devices include manual circuit breakers, disconnect switches, line valves, and mechanical blocks. Push buttons, selector switches, and software interlocks do not constitute energy isolation devices.
+
+[SECTION: 1910.147(d)(5)] Stored Energy Dissipation and Zero Energy State
+Following device application, all potentially hazardous stored or residual energy (such as in capacitors, hydraulic accumulators, pressurized air lines, elevated machine parts, and coiled springs) must be relieved, disconnected, drained, bled down, mechanically blocked, or otherwise rendered safe before work begins.
+
+[SECTION: 1910.147(d)(6)] Verification of Isolation (Try Step)
+Prior to starting work on machines that have been locked out, the authorized employee must physically verify that isolation and de-energization have been accomplished (e.g., attempt to start the unit using operating controls and verify zero voltage with an approved test meter).
+
+[SECTION: 1910.147(f)(3)] Group Lockout and Complex Operations
+In group lockout situations, an authorized employee must be designated primary responsibility. Each authorized worker must personally attach their own personal lockout device to a group lockout box or master hasp. No employee may work under another employee's single padlock.
+

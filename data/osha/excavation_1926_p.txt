@@ -1,0 +1,27 @@
+# OSHA Standard 29 CFR 1926 Subpart P - Excavations and Trenching
+NOTE: This document contains concise paraphrased technical summaries for precursor detection and automated safety retrieval. Verify official regulatory requirements at osha.gov.
+
+[SECTION: 1926.650] Scope and Definitions
+Applies to all open excavations made in the earth's surface, including trenches. Key definitions: Competent Person (capable of identifying existing and predictable hazards and authorized to take prompt corrective measures), shield (trench box), shoring (timber or hydraulic support), and sloping/benching.
+
+[SECTION: 1926.651(b)] Underground Utility Location
+Estimated locations of underground utility installations (gas, electric, water, sewer, telecommunications) must be determined prior to opening an excavation. Utility companies or 811 one-call notification services must be contacted within established response times. Exact utility locations must be determined via safe hand-digging or vacuum excavation.
+
+[SECTION: 1926.651(c)(2)] Means of Egress in Trenches
+A stairway, ladder, ramp, or other safe means of egress must be located in trench excavations that are 4 feet (1.22 m) or more in depth so as to require no more than 25 feet (7.62 m) of lateral travel for employees. Ladders must extend at least 3 feet above the surface edge and be secured.
+
+[SECTION: 1926.651(g)] Hazardous Atmospheres in Excavations
+Excavations deeper than 4 feet where oxygen deficiency or a hazardous atmosphere exists or could reasonably be expected must be tested before employees enter. Testing covers oxygen, combustible gases, and toxic contaminants (such as hydrogen sulfide or carbon monoxide). Ventilation or respiratory protection must be provided if hazards exist.
+
+[SECTION: 1926.651(j)] Protection from Falling Loads and Loose Rock/Soil
+Employees are not permitted underneath loads handled by lifting or digging equipment. Excavated materials (spoil piles) and other equipment must be kept at least 2 feet (0.61 m) from the edge of excavations or held back by retaining devices to avoid cave-in or struck-by events.
+
+[SECTION: 1926.651(k)] Daily Inspections by Competent Person
+Daily inspections of excavations, adjacent areas, and protective systems must be made by a Competent Person prior to the start of work and as needed throughout the shift (especially following rainstorms or any event increasing hazard). If evidence of cave-in hazard or slide is observed, work must immediately stop and employees evacuated.
+
+[SECTION: 1926.652(a)] Requirements for Protective Systems (5-Foot Rule)
+Each employee in an excavation 5 feet (1.52 m) deep or deeper must be protected from cave-ins by an adequate protective system (sloping, benching, shielding trench boxes, or hydraulic shoring), unless the excavation is made entirely in stable rock. For excavations less than 5 feet, a protective system is required if the Competent Person sees indications of a potential cave-in.
+
+[SECTION: 1926.652(b)-(c)] Sloping, Benching, and Shield Systems
+Soil classification (Type A, B, or C) determines maximum allowable slope angles. Type C soil requires a 1.5:1 slope (34 degrees). Trench shields must extend at least 18 inches above the surrounding soil if the trench is sloped above the box, and workers must remain strictly within the shield boundaries during trench operations.
+

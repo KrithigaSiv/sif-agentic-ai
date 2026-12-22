@@ -1,0 +1,35 @@
+# COMPANY STANDARD OPERATING PROCEDURE
+# Document ID: SOP-HSE-001 | Revision: 4.1
+# Title: Safe Working at Heights and Fall Prevention Policy
+# Organization: Apex Industrial & Construction Services
+
+SECTION 1.0 PURPOSE AND SCOPE
+This standard operating procedure mandates zero tolerance for unprotected elevated work across all Apex facilities and client job sites. This procedure applies whenever an employee, contractor, or subcontractor performs tasks where a fall hazard of 4 feet (general industry) or 6 feet (construction) or greater exists.
+
+SECTION 2.0 HIERARCHY OF FALL CONTROLS
+All work planning must follow this precedence of controls:
+2.1 Elimination: Pre-assemble structural modules or pipe racks at ground level to minimize work at height.
+2.2 Passive Prevention: Install certified physical perimeter guardrails, scaffolding with top/mid rails and toeboards, or mobile elevating work platforms (MEWPs) with enclosed guard cages.
+2.3 Travel Restraint Systems: Rig anchor points and static lanyards to prevent workers from reaching unprotected edges.
+2.4 Personal Fall Arrest Systems (PFAS): Utilize full-body harnesses, energy-absorbing lanyards, and certified 5,000 lb anchorages when passive barriers are not feasible.
+
+SECTION 3.0 MANDATORY 100% TIE-OFF POLICY
+3.1 Every individual working within 6 feet of an unprotected edge, elevated opening, or unguarded leading edge must maintain 100% positive tie-off at all times using dual shock-absorbing lanyards (Y-lanyards) or dual self-retracting lifelines (SRLs).
+3.2 Transitioning between anchor points requires keeping at least one connector securely hooked to a qualified anchor before unhooking the other.
+3.3 Connecting lanyards to conduit piping, cable trays, sprinkler lines, or handrails is strictly prohibited. Anchors must be rated for 5,000 lbs per attached worker or engineered by a certified professional engineer.
+
+SECTION 4.0 EQUIPMENT INSPECTION AND RETIREMENT
+4.1 Daily Pre-Use Inspection: Before each shift, the user must inspect harness webbing, D-rings, grommets, stitching, snap hooks, and carabiners for cuts, frays, chemical degradation, or distortion.
+4.2 Annual Competent Person Inspection: Formal documented inspection conducted by a certified Fall Protection Competent Person every 12 months.
+4.3 Impacted Gear Retirement: Any fall protection equipment subjected to an arresting force or dynamic shock load must be immediately removed from service, tagged "DEFECTIVE / OUT OF SERVICE", and cut/destroyed within 24 hours.
+
+SECTION 5.0 DROPPED OBJECTS PREVENTION SYSTEM (DROPS)
+5.1 All hand tools weighing more than 1 lb (0.5 kg) used above 6 feet must be secured with certified tool lanyards tethered to the worker or structural member.
+5.2 Bolt bags, buckets, and tool pouches must feature secure closure flaps.
+5.3 Drop exclusion zones beneath elevated work must be demarcated with red danger tape and physical stanchions with signage: "DANGER: OVERHEAD WORK - AUTHORIZED ENTRY ONLY".
+
+SECTION 6.0 EMERGENCY SUSPENSION TRAUMA RESCUE PLAN
+6.1 A site-specific written rescue plan must be established before any PFAS work begins.
+6.2 In the event of a fall arrest, rescue teams must extract the suspended worker within 14 minutes to prevent venous pooling and fatal suspension trauma.
+6.3 All full-body harnesses must be equipped with deployable suspension relief foot straps.
+

@@ -1,0 +1,29 @@
+# COMPANY STANDARD OPERATING PROCEDURE
+# Document ID: SOP-HSE-003 | Revision: 2.4
+# Title: Hot Work Permitting and Fire Prevention Procedure
+# Organization: Apex Industrial & Construction Services
+
+SECTION 1.0 SCOPE AND APPLICABILITY
+Hot work comprises any temporary operation involving open flames or producing heat and sparks. This includes electric arc welding, oxy-fuel gas cutting, brazing, thermal soldering, grinding, and powder-actuated fastening. This procedure applies to all Apex properties and client industrial facilities.
+
+SECTION 2.0 35-FOOT COMBUSTIBLE CLEARANCE RADIUS
+2.1 All combustible and flammable materials within a 35-foot (10.7-meter) radial sphere of the hot work operation must be removed to a safe location.
+2.2 If combustibles cannot be relocated, they must be covered with FM-approved fire-retardant welding blankets, tarpaulins, or metallic shields.
+2.3 Floor cracks, wall openings, pipe sleeves, and HVAC ducts within 35 feet must be sealed with fire-resistant tape or blankets to prevent hot sparks from migrating to lower levels or adjacent rooms.
+
+SECTION 3.0 MANDATORY PERMIT ISSUANCE
+3.1 A Hot Work Permit must be issued by the designated Facility Safety Officer or Permitting Authority before any work begins.
+3.2 Permits are valid for a single work shift (maximum 8 hours) and for the specific location and task listed.
+3.3 Pre-Permit Atmospheric Testing: In industrial processing areas or chemical plants, continuous flammable gas testing (LEL meter) must register 0% combustible vapor prior to permit authorization and continuously during work.
+
+SECTION 4.0 DEDICATED FIRE WATCH DUTIES
+4.1 A designated, trained Fire Watch must be present throughout the entire hot work operation.
+4.2 The Fire Watch shall have NO OTHER JOB DUTIES during the hot work activity. Assisting with fit-up, holding materials, or running tools while assigned as Fire Watch is strictly prohibited.
+4.3 Post-Work Monitoring: The Fire Watch must remain at the exact hot work site for a minimum of 60 minutes after hot work operations cease, followed by an additional 120 minutes of documented periodic walkthrough checks.
+4.4 The Fire Watch must have at least one operable 20 lb ABC dry chemical fire extinguisher immediately at hand, know the plant emergency alarm locations, and have the authority to stop work immediately upon noticing smoke or fire.
+
+SECTION 5.0 CYLINDER STORAGE AND HANDLING
+5.1 Oxygen cylinders in storage must be separated from fuel-gas cylinders or combustible materials by a minimum distance of 20 feet (6.1 m) or by a noncombustible barrier at least 5 feet high having a fire-resistance rating of at least 30 minutes.
+5.2 Valve protection caps must remain secured whenever cylinders are not connected for use or in transport.
+5.3 Cylinders must always be secured upright using chains, steel straps, or cylinder carts.
+

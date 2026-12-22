@@ -1,0 +1,35 @@
+# COMPANY STANDARD OPERATING PROCEDURE
+# Document ID: SOP-HSE-002 | Revision: 3.2
+# Title: Hazardous Energy Control Program (Lockout / Tagout - LOTO)
+# Organization: Apex Industrial & Construction Services
+
+SECTION 1.0 PURPOSE AND APPLICATION
+This procedure defines mandatory safety controls for servicing, cleaning, unjamming, calibrating, and maintaining equipment where unexpected energization or release of residual energy could cause severe injury, amputation, electrocution, or fatality.
+
+SECTION 2.0 DEFINITIONS AND ROLES
+2.1 Authorized Employee: Certified technician trained to lock out specific equipment and perform servicing.
+2.2 Affected Employee: Operates equipment or works in the area where servicing occurs under LOTO.
+2.3 Energy Isolating Device: Mechanical disconnect switch, circuit breaker, line blind, block, or slip blind. Control circuit devices (e-stops, push buttons, PLC interlocks) are NEVER acceptable as isolation devices.
+
+SECTION 3.0 SIX-STEP ISOLATION SEQUENCE
+All LOTO operations must execute the following sequential protocol without deviation:
+3.1 Notification: Inform all affected operators and supervisors that the machine will be locked out.
+3.2 Shutdown: Execute orderly operational shutdown using standard operating push buttons/consoles.
+3.3 Isolation: Operate all manual disconnect switches, valves, and circuit breakers to disconnect primary energy.
+3.4 Lockout/Tagout Application: Affix red personal safety padlock and serialized hazard tag to every isolating device. One person, one lock, one key.
+3.5 Stored Energy Dissipation: Bleed compressed air receivers, discharge electrical capacitor banks, drain hydraulic pressure accumulators, block elevated hydraulic rams, and pin counterweights.
+3.6 Zero Energy Verification (Try Step): Test operating switches to confirm machine will not start, verify zero voltage with an inspected multimeter, and vent test valves to confirm zero line pressure. Return operating controls to OFF/NEUTRAL after testing.
+
+SECTION 4.0 GROUP LOCKOUT AND HASP PROTOCOL
+4.1 When two or more technicians perform maintenance on the same equipment, a multi-lock hasp or designated group lockbox must be used.
+4.2 Each authorized employee must install their personal lock on the lockbox or hasp before commencing work.
+4.3 Master keys are strictly prohibited on site. No supervisor, manager, or coworker may remove an employee's padlock without invoking the Emergency Lock Removal Protocol (Sec 5.0).
+
+SECTION 5.0 EMERGENCY LOCK REMOVAL PROTOCOL
+5.1 If an employee leaves the site without removing their lock, the padlock may only be removed if:
+    a) The Site Operations Manager personally confirms the employee is not on the premises.
+    b) Documented contact attempts (telephone) have been made to reach the employee.
+    c) A certified technician inspects the system to ensure safe operational status.
+    d) The Site Operations Manager and Safety Manager sign the Emergency Lock Removal Form.
+    e) The employee is informed immediately upon returning to the site prior to resuming any work.
+

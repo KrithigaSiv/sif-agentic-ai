@@ -1,0 +1,21 @@
+# OSHA Standards 29 CFR 1910 Subpart S & 1926 Subpart K - Electrical Safety
+NOTE: This document contains concise paraphrased technical summaries for precursor detection and automated safety retrieval. Verify official regulatory requirements at osha.gov.
+
+[SECTION: 1910.303 / 1926.403] General Electrical Installation and Examination
+All electrical conductors and equipment must be approved, free from recognized hazards, and maintained in safe condition. Working clearances around electric equipment operating at 600V or less must be preserved (minimum 3 feet clear space, illuminated, and unobstructed). Panels and disconnect switches must be legibly marked to identify purpose.
+
+[SECTION: 1910.333(a)] De-energized Work and Working On or Near Exposed Live Parts
+Live parts to which an employee may be exposed must be de-energized before the employee works on or near them, unless the employer can demonstrate that de-energizing introduces additional or increased hazards or is infeasible due to equipment design. Live electrical work requires an Energized Electrical Work Permit (EEWP).
+
+[SECTION: 1910.333(c)(3)] Overhead Power Line Clearance
+When work is performed near overhead high-voltage power lines, lines must be de-energized and grounded, or other protective measures taken. Unqualified persons and mechanical equipment (cranes, boom lifts, ladders) must maintain a minimum distance of 10 feet for voltages up to 50 kV, plus 4 inches for every 10 kV over 50 kV.
+
+[SECTION: 1910.335] Safeguards for Personnel Protection (Electrical PPE & Tools)
+Employees working in areas with potential electrical hazards must be provided with and use electrical protective equipment rated for the voltage and arc flash calorie hazard (NFPA 70E Arc Flash category). This includes voltage-rated insulating gloves with leather protectors, arc-rated face shields, and insulated hand tools rated to 1,000V.
+
+[SECTION: 1926.404(b)(1)] Ground-Fault Protection (GFCI)
+On construction sites, employers must use either Ground Fault Circuit Interrupters (GFCI) on all 120-volt, single-phase 15- and 20-ampere receptacle outlets not part of the permanent building wiring, or maintain an Assured Equipment Grounding Conductor Program. Portable generators powering hand tools must incorporate integral GFCI protection.
+
+[SECTION: 1926.405(a)(2)] Temporary Wiring, Flexible Cords, and Cables
+Flexible cords and cables must be protected from accidental damage. Cords must not run through doorways, windows, or pinch points where sharp edges could breach insulation. Damaged cords with exposed bare copper or spliced insulation must be removed from service immediately. Extension cords must be heavy-duty, 3-wire grounded types.
+

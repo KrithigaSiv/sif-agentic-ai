@@ -1,0 +1,37 @@
+# COMPANY STANDARD OPERATING PROCEDURE
+# Document ID: SOP-HSE-004 | Revision: 5.0
+# Title: Crane Operations, Rigging, and Critical Lift Planning
+# Organization: Apex Industrial & Construction Services
+
+SECTION 1.0 PURPOSE
+Establishes mandatory engineering, inspection, operational, and rigging controls to prevent crane tip-overs, boom collapses, structural failures, dropped loads, and personnel crush or electrocution injuries.
+
+SECTION 2.0 CRITICAL LIFT DEFINITIONS AND CRITERIA
+A Written Critical Lift Plan is mandatory if an operation meets ANY of the following conditions:
+2.1 Total lifted load exceeds 75% of the crane's net rated capacity at the working radius.
+2.2 Tandem lifts involving two or more cranes or hoists.
+2.3 Lifts conducted over active processing units, high-voltage transmission lines, or occupied offices.
+2.4 Hoisting personnel using an engineered suspended man basket.
+2.5 Lifting loads of irregular center-of-gravity or unique geometric configuration exceeding 10 tons.
+Critical lift plans require signed engineering approval from the Apex Chief Rigging Engineer and Site HSE Director 48 hours prior to the lift.
+
+SECTION 3.0 GROUND CONDITIONS AND MATTING
+3.1 Soil bearing capacity must be certified by a geotechnical survey or verified by the Rigging Competent Person.
+3.2 Heavy timber crane mats or engineered steel swamp pads must be deployed under all outrigger floats. The outrigger pad surface area must be at least 3 times the outrigger float surface area.
+3.3 Outriggers must be 100% extended with crane tires completely off the ground and wheels pinned, unless operating under a specific manufacturer-approved on-rubber load chart.
+
+SECTION 4.0 RIGGING PRACTICES AND RIGGING GEAR INSPECTION
+4.1 Daily Rigging Inspection: Synthetic slings, wire rope chokers, shackles, and spreader beams must be inspected before each shift. Slings with tears, burns, broken stitching, or missing rated capacity tags must be destroyed immediately.
+4.2 Knotted, twisted, or kinked slings are strictly forbidden.
+4.3 Softeners or corner protectors must be placed between synthetic slings and sharp metal edges of lifted structural steel or machinery.
+4.4 Riggers must calculate load weight, center of gravity, sling angles, and tension prior to hook attachment. Sling angles below 30 degrees from horizontal are prohibited.
+
+SECTION 5.0 SWING RADIUS AND EXCLUSION BARRICADES
+5.1 The entire tail swing radius of the crane superstructure (counterweights) must be enclosed with rigid stanchions and yellow/black caution tape or chain to prevent pinch and crushing injuries.
+5.2 The dynamic fall zone beneath the path of travel of the suspended load must be cleared of all personnel.
+5.3 Tag Lines: At least one non-conductive synthetic tag line must be attached to the load to guide rotation. Workers must never place hands directly on suspended loads or walk under a suspended hook.
+
+SECTION 6.0 POWER LINE CLEARANCES
+6.1 No crane boom, hoist cable, or load shall approach within 20 feet of energized overhead power lines operating at 50 kV or less. For voltages above 50 kV, clearance increases by 4 inches per 10 kV.
+6.2 A dedicated spotter equipped with high-visibility vest and direct radio communication to the crane operator must be posted whenever operating within one boom length of power lines.
+

@@ -1,0 +1,21 @@
+# OSHA Standard 29 CFR 1910.146 - Permit-Required Confined Spaces (PRCS)
+NOTE: This document contains concise paraphrased technical summaries for precursor detection and automated safety retrieval. Verify official regulatory requirements at osha.gov.
+
+[SECTION: 1910.146(b)] Confined Space Definitions
+A confined space: (1) is large enough for an employee to bodily enter and perform work, (2) has limited or restricted means of entry or exit, and (3) is not designed for continuous human occupancy. A Permit-Required Confined Space (PRCS) contains or has potential to contain a hazardous atmosphere, engulfment hazard, internal converging configuration, or other recognized serious safety hazard.
+
+[SECTION: 1910.146(c)] Hazard Identification and Permitting
+The employer must evaluate the workplace to identify all permit-required confined spaces. If employees are permitted to enter, the employer must develop and implement a written permit space program. Danger signs reading "DANGER -- PERMIT-REQUIRED CONFINED SPACE, DO NOT ENTER" must be posted at all access points.
+
+[SECTION: 1910.146(d)(2)-(5)] Pre-Entry Atmospheric Testing and Continuous Monitoring
+Before an employee enters the space, the internal atmosphere must be tested with a calibrated direct-reading instrument in this specific sequence: (1) oxygen content (must be 19.5% to 23.5%), (2) flammable gases and vapors (less than 10% of lower explosive limit / LEL), and (3) toxic contaminants (such as carbon monoxide <25 ppm, hydrogen sulfide <10 ppm). Stratified testing must be conducted at top, middle, and bottom of space. Continuous atmospheric monitoring must be maintained throughout occupancy.
+
+[SECTION: 1910.146(d)(9)] Entry Permit System
+Before entry is authorized, the employer must complete an entry permit signed by the Entry Supervisor. The permit specifies space identity, purpose, authorized entrants, attendants, atmospheric test results, isolation verification, communication procedures, and emergency rescue provisions. Permits expire upon job completion or change in conditions.
+
+[SECTION: 1910.146(e)] Isolation of Energy and Hazardous Ingress
+All lines conveying flammable, toxic, or suffocating substances into the space must be physically disconnected, blinded, or double block-and-bled. Mechanical agitators, impellers, and electrical heating elements inside the space must be locked out in accordance with 1910.147.
+
+[SECTION: 1910.146(k)] Attendant and Emergency Rescue Requirements
+At least one dedicated Attendant must remain outside the permit space at all times during entry operations. The attendant must never enter the space for rescue until relieved by another attendant. Retrieval systems (chest or full-body harness, retrieval lifeline, and mechanical winch for vertical spaces over 5 feet deep) must be in place for non-entry rescue.
+

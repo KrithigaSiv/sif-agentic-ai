@@ -1,0 +1,24 @@
+# OSHA Standard 29 CFR 1926 Subpart L - Scaffolds in Construction
+NOTE: This document contains concise paraphrased technical summaries for precursor detection and automated safety retrieval. Verify official regulatory requirements at osha.gov.
+
+[SECTION: 1926.451(a)] Scaffold Capacity and Structural Integrity
+Each scaffold and scaffold component must be capable of supporting, without failure, its own weight and at least 4 times the maximum intended load applied or transmitted to it. Suspension ropes and hardware must support at least 6 times the maximum intended load. Overloading scaffolds beyond rated design capacity is strictly prohibited.
+
+[SECTION: 1926.451(b)] Scaffold Platform Construction
+Each platform on all working levels of scaffolds must be fully planked or decked between the front uprights and the guardrail supports. Scaffold planks must overlap each other by at least 12 inches unless locked in place, and extend over their end supports between 6 and 18 inches. Planks must not be painted with opaque finishes that conceal structural defects.
+
+[SECTION: 1926.451(c)] Criteria for Supported Scaffolds (Ties and Guying)
+Supported scaffolds with a height to base width ratio greater than 4:1 must be restrained from tipping by guying, tying, bracing, or equivalent means. Scaffold poles, legs, posts, frames, and uprights must bear on base plates and mudsills set on solid, level foundations.
+
+[SECTION: 1926.451(e)] Scaffold Access
+Employers must provide safe access for employees erecting, using, or dismantling scaffolds where scaffold platforms are more than 2 feet above or below a point of access. Crossbraces must never be used as a means of access or climbing. Acceptable means include portable ladders, hook-on ladders, attachable ladders, stairway-type access towers, and direct personnel hoists.
+
+[SECTION: 1926.451(g)] Fall Protection on Scaffolds (10-Foot Rule)
+Each employee on a scaffold more than 10 feet (3.1 m) above a lower level must be protected from falling to that lower level by guardrail systems or personal fall arrest systems. Guardrail systems must consist of toprails (38 to 45 inches high), midrails installed approximately halfway, and toeboards along open edges.
+
+[SECTION: 1926.451(h)] Falling Object Protection on Scaffolds
+In addition to wearing hard hats, each employee on a scaffold must be provided with additional protection from falling hand tools, debris, and materials. Where persons are required to work or pass under the scaffold, the area below must be barricaded or toeboards (minimum 3.5 inches high) and wire mesh screens installed between toeboard and guardrail.
+
+[SECTION: 1926.454] Scaffold Training and Competent Person Inspection
+Employers must have a Competent Person inspect scaffolds and scaffold components for visible defects before each work shift and after any occurrence that could affect structural integrity (e.g., impact, high winds). Scaffolds tagged yellow or red must not be mounted by unauthorized craftworkers.
+

@@ -1,0 +1,24 @@
+# OSHA Standard 29 CFR 1926 Subpart M - Fall Protection
+NOTE: This document contains concise paraphrased technical summaries for precursor detection and automated safety retrieval. Verify official regulatory requirements at osha.gov.
+
+[SECTION: 1926.500] Scope, Application, and Definitions
+Applies to all construction workplaces where employees are exposed to fall hazards from elevations. Key concepts: unprotected sides and edges, hole, leading edge, personal fall arrest system (PFAS), positioning device system, and warning line system. Uncontrolled gravity release is the primary hazard.
+
+[SECTION: 1926.501(b)(1)] Unprotected Sides and Edges (6-Foot Rule)
+Each employee on a walking/working surface with an unprotected side or edge which is 6 feet (1.8 m) or more above a lower level shall be protected from falling by the use of guardrail systems, safety net systems, or personal fall arrest systems (PFAS). Failure occurs whenever an employee works within 6 feet of an edge without active anchorage or passive physical barriers.
+
+[SECTION: 1926.501(b)(4)] Protection from Holes and Skylights
+Personal fall arrest systems, covers, or guardrail systems must protect employees from falling through holes (including skylights, floor openings, and elevator shafts) greater than 6 feet above lower levels. All covers must support at least twice the maximum anticipated load and be secured and clearly marked "HOLE" or "COVER".
+
+[SECTION: 1926.501(c)] Falling Object Protection and Dropped Objects
+When employees are exposed to falling objects from overhead work, employers must enforce: toeboards on guardrails (minimum 3.5 inches high), canopy structures, or barricaded exclusion zones beneath elevated work to prevent struck-by gravity injuries. Hard hats must be worn by all personnel in the vicinity.
+
+[SECTION: 1926.502(d)] Personal Fall Arrest Systems (PFAS) Criteria
+PFAS components must limit maximum arresting force on an employee to 1,800 pounds (8 kN) when used with a full-body harness. Body belts are prohibited for fall arrest. Lanyards and vertical lifelines must have a minimum breaking strength of 5,000 pounds (22.2 kN) per worker attached. Free fall distance must not exceed 6 feet, and contact with any lower level must be prevented.
+
+[SECTION: 1926.502(k)] Fall Protection Plan
+Used only for leading edge work, precast concrete erection, or residential construction where conventional fall protection is proven infeasible or creates a greater hazard. A designated Competent Person must prepare and supervise the plan, establish controlled access zones (CAZ), and implement designated safety monitors.
+
+[SECTION: 1926.503] Training Requirements
+Employers must provide a training program for each employee who might be exposed to fall hazards. Training must cover recognition of fall hazards, correct procedures for erecting, maintaining, inspecting, and disassembling fall protection systems, and proper donning and anchorage of personal fall arrest systems.
+
