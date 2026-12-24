@@ -1,0 +1,24 @@
+# virtual environment and secrets
+.venv
+.env
+
+# git and caches
+.git
+.gitignore
+__pycache__
+*.pyc
+.pytest_cache
+
+# local databases and vector store (rebuilt inside the image)
+chroma_db
+*.db
+*.sqlite
+*.sqlite3
+
+# editor and OS files
+.vscode
+.idea
+.DS_Store
+
+# evaluation outputs
+eval/results
