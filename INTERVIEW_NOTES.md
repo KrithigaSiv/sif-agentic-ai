@@ -43,7 +43,7 @@ In industrial compliance, hallucinated legal citations create severe liability. 
 
 ### Q4: Why is the risk scoring formula deterministic rather than an LLM guess?
 **Answer:**
-LLM-generated risk scores (e.g. asking Claude to "rate risk from 1 to 100") suffer from stochastic variance: identical incident descriptions can yield scores of 45, 68, or 85 depending on temperature and phrasing. Furthermore, "black-box" scores cannot be justified to safety auditors or OSHA inspectors.
+LLM-generated risk scores (e.g. asking the Gemini API, or optional Claude provider, to "rate risk from 1 to 100") suffer from stochastic variance: identical incident descriptions can yield scores of 45, 68, or 85 depending on temperature and phrasing. Furthermore, "black-box" scores cannot be justified to safety auditors or OSHA inspectors.
 
 We built a **transparent, deterministic formula**:
 $$\text{Score} = W_{\text{energy}} \times F_{\text{control}} \times M_{\text{recurrence}} \times (0.5 + 0.5 \times C_{\text{confidence}}) \times 100$$
@@ -89,7 +89,7 @@ Evaluation (`eval/run_eval.py`) computes:
 - SIF Precursor Detection: Precision, Recall, F1 score.
 - Confusion Matrix: Visualized and exported to `eval/results/confusion_matrix.png`.
 - Energy-Type Classification Accuracy: Percentage of positive SIF precursors with the correct high-energy label.
-- In mock deterministic mode, the rule-based engine achieves 100% precision and recall (24/24 SIF precursors, 36/36 non-SIF events). Target on live Claude API is $\ge 0.85$ F1.
+- In mock deterministic mode, the rule-based engine achieves 100% precision and recall (24/24 SIF precursors, 36/36 non-SIF events). Target on live Gemini API (with Anthropic remaining an optional provider) is $\ge 0.85$ F1.
 
 ---
 
@@ -113,7 +113,7 @@ Industrial field text is notoriously informal, incomplete, and noisy.
 
 ### Q10: If you had another month to work on this, what would you build next?
 **Answer:**
-1. **Multimodal Computer Vision:** Ingest jobsite security camera frames and smartphone photos using vision-language models (e.g., Claude 3.5 Sonnet Vision) to detect unclipped lanyards or missing machine guards directly from images.
+1. **Multimodal Computer Vision:** Ingest jobsite security camera frames and smartphone photos using vision-language models (e.g., Gemini API Vision, or optional Claude Vision) to detect unclipped lanyards or missing machine guards directly from images.
 2. **Enterprise Integrations:** Webhook connectors to ingest near-misses directly from EHS enterprise systems (Procore, Intelex, Enablon, Cority).
 3. **Active Learning Feedback Loop:** When a safety officer selects **Edit** in the Approval Queue, use those modified actions as dynamic few-shot examples for the Action Agent.
 4. **Distributed Production Infrastructure:** Replace SQLite with PostgreSQL + `pgvector` for scalable vector and relational queries, orchestrated via Celery or Temporal.

@@ -3,9 +3,11 @@
 
 # Core Framework & Agent Orchestration
 langgraph>=0.2.20
+langgraph-checkpoint-sqlite>=2.0.0
 langchain-core>=0.3.0
 
-# LLM SDK
+# LLM SDKs (Gemini default; Anthropic optional)
+google-genai>=3.12.0
 anthropic>=0.39.0
 
 # Vector Database & Embeddings
@@ -31,6 +33,3 @@ numpy>=1.26.0
 # Testing & Utilities
 pytest>=8.0.0
 python-dotenv>=1.0.0
-
-google-genai==3.12.0
-langgraph-checkpoint-sqlite

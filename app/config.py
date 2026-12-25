@@ -82,7 +82,11 @@ class Settings:
     EVAL_DIR: Path = BASE_DIR / "eval"
     EVAL_RESULTS_DIR: Path = EVAL_DIR / "results"
 
-    # LLM Settings
+    # LLM Settings (Gemini default; Anthropic optional)
+    LLM_PROVIDER: str = os.getenv("LLM_PROVIDER", "gemini").strip().lower()
+    GEMINI_API_KEY: str = os.getenv("GEMINI_API_KEY", "")
+    GEMINI_MODEL: str = os.getenv("GEMINI_MODEL", "gemini-flash-lite-latest")
+    LLM_CALL_DELAY_SECONDS: float = float(os.getenv("LLM_CALL_DELAY_SECONDS", "4"))
     ANTHROPIC_API_KEY: str = os.getenv("ANTHROPIC_API_KEY", "")
     CLAUDE_MODEL: str = os.getenv("CLAUDE_MODEL", "claude-3-7-sonnet-20250219")
     MOCK_LLM: bool = os.getenv("MOCK_LLM", "true").lower() in ("true", "1", "yes")

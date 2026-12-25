@@ -1,9 +1,10 @@
-"""Anthropic Claude LLM wrapper with structured outputs, retries, caching, and mock mode.
+"""LLM wrapper supporting Google Gemini (default) and Anthropic Claude (optional).
 
 Supports:
-- Structured output using Pydantic schemas (via Claude tool calling or JSON schema)
-- Retry with exponential backoff on API and rate-limit errors
-- Local disk caching to minimize API costs during evaluation and testing
+- Structured output using Pydantic schemas (Gemini JSON schema / Claude tool calling)
+- Retry with exponential backoff on 429, 500, and 503 errors, plus one retry on parse failure
+- Configurable inter-call delay (LLM_CALL_DELAY_SECONDS) for rate-limited free tiers
+- Local disk caching to minimize API calls during evaluation and testing
 - Deterministic MOCK_LLM mode for offline testing and evaluation without an API key
 """
 
@@ -13,8 +14,7 @@ import json
 import hashlib
 import time
 import os
-from pathlib import Path
-from typing import Type, TypeVar, Optional, Any, Dict, List
+from typing import Type, TypeVar, Optional, Any, Dict
 
 from pydantic import BaseModel, ValidationError
 from app.config import settings
@@ -22,27 +22,47 @@ from app.logging_setup import get_logger
 
 logger = get_logger("app.llm")
 
-try:
-    from dotenv import load_dotenv
-    load_dotenv()
-except ImportError:
-    pass
-
-LLM_PROVIDER = os.getenv("LLM_PROVIDER", "anthropic").strip().lower()
-GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "")
-GEMINI_MODEL = os.getenv("GEMINI_MODEL", "")
-GEMINI_DELAY_SECONDS = float(os.getenv("GEMINI_DELAY_SECONDS", "4"))
-
 T = TypeVar("T", bound=BaseModel)
 
 # Local cache directory for LLM calls
 CACHE_DIR = settings.BASE_DIR / ".cache"
 CACHE_FILE = CACHE_DIR / "llm_cache.json"
 
+RETRYABLE_STATUS_CODES = {429, 500, 503}
 
-def _get_cache_key(model: str, system: str, prompt: str, schema_name: str) -> str:
-    """Generate SHA256 cache key from request parameters."""
-    raw = f"{model}::{system}::{prompt}::{schema_name}"
+
+def _is_retryable_error(exc: Exception) -> bool:
+    """Return True for transient API errors (HTTP 429, 500, 503 or rate limits)."""
+    for attr in ("code", "status_code"):
+        status = getattr(exc, attr, None)
+        if status in RETRYABLE_STATUS_CODES:
+            return True
+    msg = str(exc).upper()
+    return any(
+        token in msg
+        for token in (
+            "429",
+            "RESOURCE_EXHAUSTED",
+            "TOO MANY REQUESTS",
+            "RATE LIMIT",
+            "500",
+            "INTERNAL",
+            "503",
+            "UNAVAILABLE",
+            "OVERLOADED",
+        )
+    )
+
+
+def _is_parse_error(exc: Exception) -> bool:
+    """Return True when the LLM returned empty, invalid JSON, or schema-invalid output."""
+    return isinstance(exc, (ValidationError, json.JSONDecodeError, ValueError))
+
+
+def _get_cache_key(model: str, system: str, prompt: str, schema_name: str, is_mock: bool = False) -> str:
+    """Generate SHA256 cache key from request parameters (separating mock and live entries)."""
+    prefix = "mock::" if is_mock else ""
+    raw = f"{prefix}{model}::{system}::{prompt}::{schema_name}"
     return hashlib.sha256(raw.encode("utf-8")).hexdigest()
 
 
@@ -68,7 +88,7 @@ def _save_cache(cache_data: Dict[str, Any]) -> None:
 
 
 class LLMClient:
-    """Client for interacting with Claude or generating deterministic mock outputs."""
+    """Client for interacting with Gemini (default), Claude (optional), or deterministic mocks."""
 
     def __init__(
         self,
@@ -76,43 +96,86 @@ class LLMClient:
         model: Optional[str] = None,
         mock_mode: Optional[bool] = None,
         use_cache: bool = True,
+        provider: Optional[str] = None,
+        call_delay_seconds: Optional[float] = None,
     ):
-        self.provider = LLM_PROVIDER
-        if self.provider == "gemini":
-            self.api_key = api_key or GEMINI_API_KEY
-            self.model = model or GEMINI_MODEL
-        else:
-            self.api_key = api_key or settings.ANTHROPIC_API_KEY
-            self.model = model or settings.CLAUDE_MODEL
+        self.provider = (
+            provider
+            if provider is not None
+            else os.getenv("LLM_PROVIDER", settings.LLM_PROVIDER)
+        ).strip().lower()
 
-        self.mock_mode = (
-            mock_mode
-            if mock_mode is not None
-            else (settings.MOCK_LLM or not self.api_key or self.api_key.startswith("mock-"))
-        )
+        if self.provider == "gemini":
+            self.api_key = (
+                api_key
+                if api_key is not None
+                else os.getenv("GEMINI_API_KEY", settings.GEMINI_API_KEY)
+            )
+            self.model = (
+                model
+                if model is not None
+                else os.getenv("GEMINI_MODEL", settings.GEMINI_MODEL)
+            )
+        elif self.provider == "anthropic":
+            self.api_key = (
+                api_key
+                if api_key is not None
+                else os.getenv("ANTHROPIC_API_KEY", settings.ANTHROPIC_API_KEY)
+            )
+            self.model = (
+                model
+                if model is not None
+                else os.getenv("CLAUDE_MODEL", settings.CLAUDE_MODEL)
+            )
+        else:
+            raise ValueError(
+                f"Unsupported LLM_PROVIDER: {self.provider!r}. Expected 'gemini' or 'anthropic'."
+            )
+
+        if mock_mode is None:
+            env_mock = os.getenv("MOCK_LLM")
+            if env_mock is not None:
+                self.mock_mode = env_mock.strip().lower() in ("true", "1", "yes")
+            else:
+                self.mock_mode = settings.MOCK_LLM
+        else:
+            self.mock_mode = mock_mode
+
         self.use_cache = use_cache
+        self.call_delay_seconds = (
+            float(call_delay_seconds)
+            if call_delay_seconds is not None
+            else float(os.getenv("LLM_CALL_DELAY_SECONDS", str(settings.LLM_CALL_DELAY_SECONDS)))
+        )
+        self._last_call_time: Optional[float] = None
         self._client = None
 
-        if not self.mock_mode and not self.model:
-            logger.warning("No model name set for the chosen provider. Falling back to mock mode.")
-            self.mock_mode = True
-
         if not self.mock_mode:
-            try:
+            if not self.api_key:
                 if self.provider == "gemini":
-                    from google import genai
-                    self._client = genai.Client(api_key=self.api_key)
-                else:
-                    import anthropic
-                    self._client = anthropic.Anthropic(api_key=self.api_key)
-                logger.info(f"Initialized {self.provider} client with model: {self.model}")
-            except Exception as e:
-                logger.warning(f"Failed to initialize {self.provider} client ({e}). Falling back to mock mode.")
-                self.mock_mode = True
+                    raise ValueError(
+                        "GEMINI_API_KEY is required when LLM_PROVIDER='gemini' and MOCK_LLM=false. "
+                        "Get a free key at https://aistudio.google.com or set MOCK_LLM=true."
+                    )
+                raise ValueError(
+                    "ANTHROPIC_API_KEY is required when LLM_PROVIDER='anthropic' and MOCK_LLM=false. "
+                    "Set ANTHROPIC_API_KEY in .env or set MOCK_LLM=true."
+                )
 
-        if self.mock_mode:
+            if not self.model:
+                raise ValueError(
+                    f"Model name must be configured for provider '{self.provider}' when MOCK_LLM=false."
+                )
+
+            if self.provider == "gemini":
+                from google import genai
+                self._client = genai.Client(api_key=self.api_key)
+            else:
+                import anthropic
+                self._client = anthropic.Anthropic(api_key=self.api_key)
+            logger.info(f"Initialized {self.provider} client with model: {self.model}")
+        else:
             logger.info("LLMClient initialized in MOCK mode (offline deterministic execution).")
-
 
     def generate_structured(
         self,
@@ -124,7 +187,7 @@ class LLMClient:
     ) -> T:
         """Generate structured output validated against a Pydantic model."""
         schema_name = response_model.__name__
-        cache_key = _get_cache_key(self.model, system_prompt, prompt, schema_name)
+        cache_key = _get_cache_key(self.model, system_prompt, prompt, schema_name, is_mock=self.mock_mode)
 
         # Check disk cache
         if self.use_cache:
@@ -145,22 +208,33 @@ class LLMClient:
                 _save_cache(cache)
             return mock_result
 
-        # Live Claude API call with retries and exponential backoff
-                # Live API call with retries and backoff
-        if self.provider == "gemini":
-            max_retries = max(max_retries, 3)
+        # Live API call with retries, exponential backoff, and parse-failure retry
+        effective_max_retries = max(max_retries, 3) if self.provider == "gemini" else max_retries
+        api_attempt = 0
+        parse_retries_used = 0
+        last_error: Optional[Exception] = None
 
-        attempt = 0
-        last_error = None
-
-        while attempt <= max_retries:
+        while True:
             try:
-                logger.info(f"Calling {self.provider} ({self.model}) for {schema_name} (attempt {attempt + 1})")
+                if (
+                    self.provider == "gemini"
+                    and self.call_delay_seconds > 0
+                    and self._last_call_time is not None
+                ):
+                    elapsed = time.monotonic() - self._last_call_time
+                    remaining = self.call_delay_seconds - elapsed
+                    if remaining > 0:
+                        time.sleep(remaining)
+
+                logger.info(
+                    f"Calling {self.provider} ({self.model}) for {schema_name} "
+                    f"(attempt {api_attempt + parse_retries_used + 1})"
+                )
                 if self.provider == "gemini":
                     validated = self._call_gemini(prompt, response_model, system_prompt, temperature)
-                    time.sleep(GEMINI_DELAY_SECONDS)
                 else:
                     validated = self._call_claude(prompt, response_model, system_prompt, temperature)
+                self._last_call_time = time.monotonic()
 
                 if self.use_cache:
                     cache = _load_cache()
@@ -171,17 +245,32 @@ class LLMClient:
 
             except Exception as e:
                 last_error = e
-                attempt += 1
-                wait_time = 2 ** attempt
-                if "429" in str(e) or "RESOURCE_EXHAUSTED" in str(e):
-                    wait_time = 20 * attempt  # rate limit: wait longer
-                logger.warning(f"LLM call failed (attempt {attempt}): {e}. Retrying in {wait_time}s...")
-                time.sleep(wait_time)
+                self._last_call_time = time.monotonic()
 
-        logger.error(f"Failed to generate structured response after {max_retries + 1} attempts: {last_error}")
+                if _is_retryable_error(e) and api_attempt < effective_max_retries:
+                    api_attempt += 1
+                    is_rate_limit = "429" in str(e) or "RESOURCE_EXHAUSTED" in str(e).upper() or getattr(e, "code", None) == 429 or getattr(e, "status_code", None) == 429
+                    wait_time = (2 ** api_attempt) * 5 if is_rate_limit else (2 ** api_attempt)
+                    logger.warning(
+                        f"Retryable LLM error (attempt {api_attempt}/{effective_max_retries}): {e}. "
+                        f"Retrying in {wait_time}s..."
+                    )
+                    time.sleep(wait_time)
+                    continue
+
+                if _is_parse_error(e) and parse_retries_used < 1:
+                    parse_retries_used += 1
+                    logger.warning(
+                        f"Structured output parse failed ({e}). Retrying once..."
+                    )
+                    continue
+
+                break
+
+        logger.error(f"Failed to generate structured response: {last_error}")
         raise RuntimeError(f"LLM generation failed: {last_error}") from last_error
 
-    def _call_gemini(self, prompt, response_model, system_prompt, temperature):
+    def _call_gemini(self, prompt: str, response_model: Type[T], system_prompt: str, temperature: float) -> T:
         """Call Gemini and return a validated Pydantic object."""
         from google.genai import types
 
@@ -200,7 +289,7 @@ class LLMClient:
             raise ValueError("Gemini returned an empty response")
         return response_model.model_validate_json(response.text)
 
-    def _call_claude(self, prompt, response_model, system_prompt, temperature):
+    def _call_claude(self, prompt: str, response_model: Type[T], system_prompt: str, temperature: float) -> T:
         """Call Claude (tool calling) and return a validated Pydantic object."""
         schema_name = response_model.__name__
         tool_name = f"record_{schema_name.lower()}"

@@ -6,7 +6,7 @@
 [![Streamlit](https://img.shields.io/badge/dashboard-Streamlit-red.svg)](https://streamlit.io/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
-An enterprise multi-agent safety intelligence system that identifies **SIF (Serious Injury or Fatality) Precursors** from workplace near-miss reports using an **LLM (Gemini or Claude)** and an **energy-based safety paradigm**, grounds hazard flags in authoritative **OSHA and SOP citations via ChromaDB RAG**, detects **repeating site clusters**, calculates **deterministic risk scores**, formulates corrective actions adhering to the **NIOSH Hierarchy of Controls**, and enforces **human-in-the-loop review** via LangGraph state interrupts.
+An enterprise multi-agent safety intelligence system that identifies **SIF (Serious Injury or Fatality) Precursors** from workplace near-miss reports using the **Gemini API** (with **Anthropic Claude** available as an optional provider) and an **energy-based safety paradigm**, grounds hazard flags in authoritative **OSHA and SOP citations via ChromaDB RAG**, detects **repeating site clusters**, calculates **deterministic risk scores**, formulates corrective actions adhering to the **NIOSH Hierarchy of Controls**, and enforces **human-in-the-loop review** via LangGraph state interrupts.
 
 ---
 
@@ -35,7 +35,7 @@ flowchart TD
     end
 
     subgraph CLASSIFICATION ["2. Energy-Based Analysis & RAG"]
-        B --> C["SIF Classifier Agent\n(LLM (Gemini or Claude) / Pydantic Few-Shot)"]
+        B --> C["SIF Classifier Agent\n(Gemini API / Pydantic Few-Shot)"]
         D[("ChromaDB Vector Store\n(OSHA Standards & SOPs)")] <-->|Semantic RAG| C
     end
 
@@ -78,7 +78,7 @@ flowchart TD
 2. **SIF Classifier Agent ([`app/agents/classifier.py`](app/agents/classifier.py)):**
    - Evaluates incident narratives against 10 high-energy categories: **Gravity, Electrical, Pressure, Mechanical, Chemical, Thermal, Motion, Radiation, Biological, and Sound**.
    - Identifies the specific barrier failure and queries ChromaDB for relevant OSHA 1910/1926 standards and company SOPs.
-   - Uses an **LLM (Gemini or Claude)** and enforces structured Pydantic v2 schemas with automated retries.
+   - Uses the **Gemini API** (Anthropic Claude remains an optional provider) and enforces structured Pydantic v2 schemas with automated retries.
 
 3. **Pattern Detection Agent ([`app/agents/pattern.py`](app/agents/pattern.py)):**
    - Discovers repeating hazards using a hybrid of relational SQL queries (site and hazard matching within a 30-day window) and dense semantic vector search over past reports.
@@ -146,20 +146,19 @@ Copy-Item .env.example .env
 ```
 
 ### Environment Configuration (`.env`)
-The system defaults to deterministic offline mock mode (`MOCK_LLM=true`) requiring no external API keys:
+The system defaults to deterministic offline mock mode (`MOCK_LLM=true`) requiring no external API keys. For live calls, Google Gemini is the default provider (get a free key at https://aistudio.google.com), and Anthropic remains an optional provider:
 ```env
+# LLM Provider Configuration (Gemini is the default)
+LLM_PROVIDER=gemini
+GEMINI_API_KEY=your_gemini_api_key_here
+GEMINI_MODEL=gemini-flash-lite-latest
+LLM_CALL_DELAY_SECONDS=4
+
 # Toggle between offline deterministic mock mode (true) and live API (false)
 MOCK_LLM=true
 
-# Anthropic Claude API Configuration (used when MOCK_LLM=false)
-ANTHROPIC_API_KEY=your-api-key-here
-CLAUDE_MODEL=claude-sonnet-5-5
-
-# LLM Provider Configuration (used when MOCK_LLM=false)
-LLM_PROVIDER=gemini
-GEMINI_API_KEY=your-gemini-api-key-here
-GEMINI_MODEL=your-gemini-model-id
-GEMINI_DELAY_SECONDS=your-delay-seconds-here
+# Optional Anthropic Claude provider
+ANTHROPIC_API_KEY=optional_only_if_LLM_PROVIDER_is_anthropic
 
 # Paths & Settings
 CHROMA_PERSIST_DIRECTORY=data/chroma_db
@@ -271,7 +270,7 @@ sif-agentic-ai/
 ├── app/
 │   ├── config.py                  # Energy weights, risk thresholds, & settings
 │   ├── schemas.py                 # Pydantic v2 schemas & LangGraph state definitions
-│   ├── llm.py                     # LLM (Gemini or Claude) client wrapper, structured output, cache & mock
+│   ├── llm.py                     # Gemini API client wrapper (optional Anthropic), structured output, cache & mock
 │   ├── db.py                      # SQLite ORM models, CRUD, and audit logging
 │   ├── logging_setup.py           # Structured logging with step duration metrics
 │   ├── graph.py                   # LangGraph orchestration, checkpointer, & interrupts
