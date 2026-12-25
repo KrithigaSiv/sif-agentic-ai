@@ -16,7 +16,8 @@ jobs:
     name: Continuous Integration
     runs-on: ubuntu-latest
     env:
-      MOCK_LLM: "true"   # tests never call the real API
+      MOCK_LLM: "true"             # tests never call the real API
+      GEMINI_API_KEY: "dummy"   # tests never call the real API
     steps:
       - name: Checkout Code
         uses: actions/checkout@v4
