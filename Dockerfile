@@ -8,6 +8,13 @@ WORKDIR /app
 COPY requirements.txt /app/
 RUN pip install --no-cache-dir -r requirements.txt
 
+# download the embedding model with retries; fail the build if all attempts fail
+RUN for i in 1 2 3 4 5 6; do \
+      python -c "from sentence_transformers import SentenceTransformer; SentenceTransformer('all-MiniLM-L6-v2')" && exit 0; \
+      echo "Attempt $i failed, retrying in 20s..."; \
+      sleep 20; \
+    done; exit 1
+
 # copy the project
 COPY . /app
 
